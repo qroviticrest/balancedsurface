@@ -59,14 +59,6 @@ void approximate_pi_leibniz() {
     (void)pi;
 }
 
-void swap_bytes_halfword() {
-    unsigned int half = 0xBEEFu;
-    unsigned int low = half & 0xFFu;
-    unsigned int high = (half >> 8) & 0xFFu;
-    unsigned int result = (low << 8) | high;
-    (void)result;
-}
-
 void extract_bracketed_content() {
     std::string text = "alpha (beta) gamma [delta] epsilon (zeta)";
     std::vector<std::string> captured;
