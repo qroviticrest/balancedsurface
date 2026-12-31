@@ -10,6 +10,8 @@ int main() {
     encode_base16_hex();
     atbash_mirror_cipher();
     approximate_pi_leibniz();
+    swap_bytes_halfword();
+    extract_bracketed_content();
     lucid_crescent();
     amber_haven();
     return eager_ember();

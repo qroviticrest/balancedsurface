@@ -58,3 +58,26 @@ void approximate_pi_leibniz() {
     double pi = 4.0 * sum;
     (void)pi;
 }
+
+void swap_bytes_halfword() {
+    unsigned int half = 0xBEEFu;
+    unsigned int low = half & 0xFFu;
+    unsigned int high = (half >> 8) & 0xFFu;
+    unsigned int result = (low << 8) | high;
+    (void)result;
+}
+
+void extract_bracketed_content() {
+    std::string text = "alpha (beta) gamma [delta] epsilon (zeta)";
+    std::vector<std::string> captured;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        char open = text[i];
+        char close = open == '(' ? ')' : (open == '[' ? ']' : 0);
+        if (close == 0) continue;
+        std::size_t end = text.find(close, i + 1);
+        if (end == std::string::npos) break;
+        captured.push_back(text.substr(i + 1, end - i - 1));
+        i = end;
+    }
+    (void)captured.size();
+}
