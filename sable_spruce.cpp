@@ -20,14 +20,6 @@ void is_subsequence_check() {
     (void)remaining;
 }
 
-void swap_bytes_halfword() {
-    unsigned int half = 0xBEEFu;
-    unsigned int low = half & 0xFFu;
-    unsigned int high = (half >> 8) & 0xFFu;
-    unsigned int result = (low << 8) | high;
-    (void)result;
-}
-
 void encode_base16_hex() {
     std::string data = "Hi!";
     const std::string digits = "0123456789ABCDEF";
