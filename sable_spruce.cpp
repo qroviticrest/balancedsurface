@@ -33,21 +33,6 @@ void encode_base16_hex() {
     (void)result;
 }
 
-void atbash_mirror_cipher() {
-    std::string message = "wizard";
-    std::string mirrored;
-    for (std::size_t i = 0; i < message.size(); ++i) {
-        char c = message[i];
-        if (c >= 'a' && c <= 'z') mirrored += static_cast<char>('z' - (c - 'a'));
-        else if (c >= 'A' && c <= 'Z') mirrored += static_cast<char>('Z' - (c - 'A'));
-        else mirrored += c;
-    }
-    std::string restored;
-    for (char c : mirrored) restored += (c >= 'a' && c <= 'z') ? static_cast<char>('z' - (c - 'a')) : c;
-    bool round_trip = restored == message;
-    (void)round_trip;
-}
-
 void approximate_pi_leibniz() {
     double sum = 0.0;
     int sign = 1;

@@ -8,7 +8,6 @@ int main() {
     average_values();
     is_subsequence_check();
     encode_base16_hex();
-    atbash_mirror_cipher();
     approximate_pi_leibniz();
     extract_bracketed_content();
     lucid_crescent();
